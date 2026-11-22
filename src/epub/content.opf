@@ -78,7 +78,7 @@
 		No scans available. Possibly coming soon? https://mainichi.jp/english/articles/20221110/p2a/00m/0bu/007000c -->
 		<!-- Okuni to Gohei, 1922 – trans. Okuni and Gohei, 1931
 		Eric S. Bell and Eiji Ukai, Eminent Authors of Contemporary Japan, 1-29 -->
-		<!-- <dc:source>https://en.wikisource.org/wiki/Eminent_Authors_of_Contemporary_Japan/Volume_2/Okuni_and_Gohei</dc:source> -->
+		<dc:source>https://en.wikisource.org/wiki/Eminent_Authors_of_Contemporary_Japan/Volume_2/Okuni_and_Gohei</dc:source>
 		<!-- Byakko no yu, 1923 – trans. The White Fox, 1930 -->
 		<dc:source>https://en.wikisource.org/wiki/Eminent_Authors_of_Contemporary_Japan/Volume_1/The_White_Fox</dc:source>
 		<!-- Mandorin o hiku otoko, 1925 – trans. The Man with the Mandoline, 1972
@@ -135,6 +135,9 @@
 		<meta property="file-as" refines="#translator-4">Bell, Eric S.</meta>
 		<meta property="schema:alternateName" refines="#translator-4">Eric Stewart Bell</meta>
 		<meta property="role" refines="#translator-4" scheme="marc:relators">trl</meta>
+		<dc:contributor id="translator-5">Tada Yoshinobu</dc:contributor>
+		<meta property="file-as" refines="#translator-5">Tada, Yoshinobu</meta>
+		<meta property="role" refines="#translator-5" scheme="marc:relators">trl</meta>
 		<dc:contributor id="artist">John Singer Sargent</dc:contributor>
 		<meta property="file-as" refines="#artist">Sargent, John Singer</meta>
 		<link href="https://en.wikipedia.org/wiki/John_Singer_Sargent" refines="#artist" rel="schema:sameAs"/>
@@ -173,6 +176,7 @@
 		<item href="text/foreword.xhtml" id="foreword.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/halftitlepage.xhtml" id="halftitlepage.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+		<item href="text/okuni-and-gohei.xhtml" id="okuni-and-gohei.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/tattooing.xhtml" id="tattooing.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-white-fox.xhtml" id="the-white-fox.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg"/>
@@ -186,6 +190,7 @@
 		<itemref idref="halftitlepage.xhtml"/>
 		<itemref idref="tattooing.xhtml"/>
 		<itemref idref="a-springtime-case.xhtml"/>
+		<itemref idref="okuni-and-gohei.xhtml"/>
 		<itemref idref="the-white-fox.xhtml"/>
 		<itemref idref="endnotes.xhtml"/>
 		<itemref idref="colophon.xhtml"/>
