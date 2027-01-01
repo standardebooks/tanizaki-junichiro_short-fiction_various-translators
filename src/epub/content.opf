@@ -104,8 +104,8 @@
 		Howard Hibbert, Seven Japanese Tales -->
 		<!-- Futen rojin nikki, 1962 – trans. The Diary of a Mad Old Man, 1965
 		Howard Hibbert, The Diary of a Mad Old Man -->
-		<meta property="schema:wordCount">41016</meta>
-		<meta property="schema:educationalLevel">78.08</meta>
+		<meta property="schema:wordCount">47903</meta>
+		<meta property="schema:educationalLevel">78.48</meta>
 		<link href="https://en.wikipedia.org/wiki/Jun%27ichir%C5%8D_Tanizaki#Bibliography" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
